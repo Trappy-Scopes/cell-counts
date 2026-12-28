@@ -1,0 +1,3 @@
+type,scopeid,mid,sid,dt,sessiontime,machinetime,attribs,eid,scriptid,exptime,measureid,measureidx,success,counts,df,density,label,sep,sample_media_ratio,scaled_density
+measurement,MDev,,587d9bb3b2,2026-12-28 19:14:50.430001,13886.380169708002,1798485290429992000,{},587d9bb3b2,,13886.37528675,ab316b9e36,0,,"(7, 3, 4, 25, 15)",2.0,216000.0,Dptx2-22Dec26,False,,216000.0
+measurement,MDev,,587d9bb3b2,2026-12-28 19:16:01.884928,13957.8386345,1798485361884917000,{},587d9bb3b2,,13957.833763167,ab316b9e36,1,,"(1, 0, 0, 1, 0)",1.5,6000.0,Dptx2-22Dec26,True,"(1, 19)",120000.0
